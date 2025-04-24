@@ -91,4 +91,6 @@ Best For | Teams looking to improve existing processes, service delivery, suppor
 
 ![](https://media.geeksforgeeks.org/wp-content/uploads/20240607161818/Kanban-vs-Scrum.webp)
 
+![](https://cdn-dilge.nitrocdn.com/CEoyLRJrMZkvcZHgfQFGOitFXuUyzTkm/assets/images/optimized/rev-5858ab4/projectmanagement.ie/wp-content/uploads/2022/05/kanban-board-vs-scrum-board.png)
+
 
