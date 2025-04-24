@@ -89,6 +89,6 @@ Adaptability | High — system evolves based on data and team needs | Medium —
 Scalability | Naturally scalable across services and enterprise | Requires additional frameworks (e.g., SAFe, Nexus, LeSS) to scale
 Best For | Teams looking to improve existing processes, service delivery, support workflows | Product development teams creating new functionality in increments
 
-![](https://digitalleadership.com/wp-content/uploads/2022/03/Kanban-Vs-Scrum.webp)
+![](https://media.geeksforgeeks.org/wp-content/uploads/20240607161818/Kanban-vs-Scrum.webp)
 
 
