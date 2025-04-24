@@ -9,6 +9,56 @@ Kanban method helps to manage this invisible work by visualizing it on a whitebo
 
 Kanban is a popular approach to implementing Agile and DevOps principles in software development. It involves real-time discussion of resources and full transparency of processes. Work tasks are displayed on a Kanban board, so team members can view the status of each task at any time.
 
+## Structuring the Kanban process
+To successfully implement the Kanban Method in a software development team, it's essential to systematize how work is managed and executed. A well-structured Kanban process promotes steady task flow and efficient workflow control. Here's how to approach it:
+
+1. **Visualize the Workflow.** Start by mapping out your team’s development process on a Kanban board — physical or digital. Represent each key stage of the workflow, from task creation to completion, so everyone has a clear, shared understanding of how work flows.
+2. **Standardize Workflow Stages.** Define and formalize the stages of your process to match your team's needs. While common stages like To Do, In Progress, and Done are a good starting point, tailor them to reflect your actual development lifecycle.
+3. **Identify Blockers and Dependencies.** Ensure the board makes it easy to spot blocked tasks or interdependencies at a glance. This level of transparency helps teams resolve issues quickly and keep the flow uninterrupted.
+4. **Limit Work in Progress (WIP).** Apply WIP limits to each stage of the workflow. This prevents overload, encourages focus, and maintains a sustainable pace of work. It also reduces task-switching, improving overall efficiency.
+5.  **Foster Team Collaboration.** Promote a culture of collaboration where team members actively help move tasks forward and work together to resolve bottlenecks. This shared responsibility accelerates delivery and strengthens team cohesion.
+6.  **Use Detailed Kanban Cards.** Represent each task with a Kanban card containing key information like a description, assignee, and estimated time to complete. These cards improve visibility and accountability, making progress easier to track across the team.
+
+## The values of Kanban
+
+- transparency, 
+- balance, 
+- cooperation, 
+- customer focus, 
+- flow, 
+- leadership, 
+- understanding, 
+- agreement, 
+- respect.
+
+## Why kanban boards are needed
+
+The kanban system allows delegating tasks, managing project implementation of any complexity, and quickly identifying “weak links”. It is easier for team members to perform visually organized tasks - the efficiency of work increases while reducing the workload, and the problem of forgotten tasks and missed deadlines is solved automatically.
+
+A team in a kanban system is a single mechanism: if one member fails to cope with his tasks, the whole project will suffer. At the same time, the board not only helps to detect shortcomings - the visualization of the process shows the contribution and value of each employee, which eventually becomes a great source of motivation.
+
+In IT, kanban boards have become part of the Lean Software Development concept. Kanban boards of lean developers have sections according to the working status of tasks:
+
+    * tasks under discussion;
+    * agreed tasks;
+    * code writing;
+    * testing;
+    * confirmation;
+    * completed tasks.
+
+## Types of boards
+### Physical
+
+Divided into multiple sections to separate workflows:
+
+    * Into scheduled tasks awaiting the assignment of executors;
+    * tasks in progress;
+    * completed tasks.
+
+### Programmatic
+
+They represent a workspace divided into the required number of columns. Cards with tasks are placed in them. The cards are moved from one column to another as the work on individual stages and the project as a whole progresses. The most popular software kanban solutions are Trello and Jira. Many additional tools are available in software kanban systems. For example, a dashboard for monitoring key team performance indicators, integration with third-party services and applications - from messengers to CRM. Task cards have options for collaborative work: assigning and notifying those responsible, checklists and comments, and the ability to attach any documents and multimedia files.
+
 ## What is the difference between the Kanban method and Scrum? 
 
 Feature / Aspect | Kanban Method | Scrum Framework
@@ -29,24 +79,6 @@ Adaptability | High — system evolves based on data and team needs | Medium —
 Scalability | Naturally scalable across services and enterprise | Requires additional frameworks (e.g., SAFe, Nexus, LeSS) to scale
 Best For | Teams looking to improve existing processes, service delivery, support workflows | Product development teams creating new functionality in increments
 
-## Structuring the Kanban process
-To successfully implement the Kanban Method in a software development team, it's essential to systematize how work is managed and executed. A well-structured Kanban process promotes steady task flow and efficient workflow control. Here's how to approach it:
+![](https://digitalleadership.com/wp-content/uploads/2022/03/Kanban-Vs-Scrum.webp)
 
-1. Visualize the Workflow
 
-Start by mapping out your team’s development process on a Kanban board — physical or digital. Represent each key stage of the workflow, from task creation to completion, so everyone has a clear, shared understanding of how work flows.
-2. Standardize Workflow Stages
-
-Define and formalize the stages of your process to match your team's needs. While common stages like To Do, In Progress, and Done are a good starting point, tailor them to reflect your actual development lifecycle.
-3. Identify Blockers and Dependencies
-
-Ensure the board makes it easy to spot blocked tasks or interdependencies at a glance. This level of transparency helps teams resolve issues quickly and keep the flow uninterrupted.
-4. Limit Work in Progress (WIP)
-
-Apply WIP limits to each stage of the workflow. This prevents overload, encourages focus, and maintains a sustainable pace of work. It also reduces task-switching, improving overall efficiency.
-5. Foster Team Collaboration
-
-Promote a culture of collaboration where team members actively help move tasks forward and work together to resolve bottlenecks. This shared responsibility accelerates delivery and strengthens team cohesion.
-6. Use Detailed Kanban Cards
-
-Represent each task with a Kanban card containing key information like a description, assignee, and estimated time to complete. These cards improve visibility and accountability, making progress easier to track across the team.
