@@ -39,25 +39,35 @@ A team in a kanban system is a single mechanism: if one member fails to cope wit
 
 In IT, kanban boards have become part of the Lean Software Development concept. Kanban boards of lean developers have sections according to the working status of tasks:
 
-    * tasks under discussion;
-    * agreed tasks;
-    * code writing;
-    * testing;
-    * confirmation;
-    * completed tasks.
+* tasks under discussion;
+* agreed tasks;
+* code writing;
+* testing;
+* confirmation;
+* completed tasks.
 
 ## Types of boards
 ### Physical
 
 Divided into multiple sections to separate workflows:
 
-    * Into scheduled tasks awaiting the assignment of executors;
-    * tasks in progress;
-    * completed tasks.
+* Into scheduled tasks awaiting the assignment of executors;
+* tasks in progress;
+* completed tasks.
 
 ### Programmatic
 
 They represent a workspace divided into the required number of columns. Cards with tasks are placed in them. The cards are moved from one column to another as the work on individual stages and the project as a whole progresses. The most popular software kanban solutions are Trello and Jira. Many additional tools are available in software kanban systems. For example, a dashboard for monitoring key team performance indicators, integration with third-party services and applications - from messengers to CRM. Task cards have options for collaborative work: assigning and notifying those responsible, checklists and comments, and the ability to attach any documents and multimedia files.
+
+## Implementation of Kanban in various business areas:
+
+Kanban, though originated in the manufacturing environment, has been used effectively in other areas as well. For example:
+
+* Marketing: Visualizing marketing campaigns, content maintenance or social media. Kanban helps to track the progress of tasks and organize work for creating promotional materials, audience analysis, and other activities.
+
+* Legal and Consulting Services: Kanban can be used to manage litigation cases, contract preparation tasks, approvals or investigations. This allows you to track the status of each case and avoid missing deadlines or errors.
+
+* Education: Using Kanban to manage student projects or teaching teams can improve the efficiency of educational tasks.
 
 ## What is the difference between the Kanban method and Scrum? 
 
