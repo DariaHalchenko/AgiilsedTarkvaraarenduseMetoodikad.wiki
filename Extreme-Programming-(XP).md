@@ -99,6 +99,9 @@ Coach | Helps the team follow XP practices, provides mentoring and support.
 Tracker | Monitors task progress and helps the team analyze actual velocity and planning accuracy.
 Tester | Assists in creating automated tests and ensuring sufficient test coverage.
 
+
+***
+
 ## Comparison: XP vs Scrum vs Kanban
 Criteria | Extreme Programming (XP) | Scrum | Kanban
 -- | -- | -- | --
@@ -112,6 +115,10 @@ Performance Tracking | Maintained through sustainable pace and testing | Measure
 Changing Priorities | Possible at any time | Only between sprints | Possible at any time
 Team Size | Small teams (5–12 people) | Small teams (5–9 people) | Suitable for teams of any size
 Best for | Startups and fast-changing environments | Projects with clear phases and deliverables | Support, maintenance, operational workflows
+
+***
+
+![](https://images.slideplayer.com/36/10622126/slides/slide_6.jpg)
 
 ***
 
