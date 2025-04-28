@@ -34,7 +34,7 @@ Five rules of extreme programming:
 **2. Management** - In XP, it is important to maintain a balance in the work process by ensuring adequate information and task sharing.
 **3. Designing** - starting with as simple a project as possible, which can then be made more complex.
 **4. Coding** - coding should be done with the client and involves pair programming to improve the quality of the code.
-**5. testing** - all code should be unit tested before being included in the project, additional tests should be created if errors are found.
+**5. Testing** - all code should be unit tested before being included in the project, additional tests should be created if errors are found.
 
 ![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgB8yvxW79ipjILdHRVgKW4x6PcOghZhyphenhyphennb0OvvCr14uT4t2QWz8Bnov0ulsdWNwUPcjOunLdkttSGwZEaPsFPdIdmObson1NkNA_DxIAWpgeYF1_HRHz0u0cbowZ64ykAtc0ev7yc3vmjO/s1600/12.PNG)
 
