@@ -99,6 +99,9 @@ Coach | Helps the team follow XP practices, provides mentoring and support.
 Tracker | Monitors task progress and helps the team analyze actual velocity and planning accuracy.
 Tester | Assists in creating automated tests and ensuring sufficient test coverage.
 
+***
+
+![](https://images.slideplayer.com/36/10622126/slides/slide_6.jpg)
 
 ***
 
@@ -116,10 +119,9 @@ Changing Priorities | Possible at any time | Only between sprints | Possible at 
 Team Size | Small teams (5–12 people) | Small teams (5–9 people) | Suitable for teams of any size
 Best for | Startups and fast-changing environments | Projects with clear phases and deliverables | Support, maintenance, operational workflows
 
-***
-
-![](https://images.slideplayer.com/36/10622126/slides/slide_6.jpg)
 
 ***
 
-![](https://www.pmi.org/-/media/pmi/microsites/disciplined-agile/scrum-kanban-xp.png?rev=b1427aa5c8154c9bb15e2203889e45f2&sc_lang=en)
+![pilt](https://github.com/user-attachments/assets/abd4e840-ba99-477f-98f6-db02399373e7)
+
+***
