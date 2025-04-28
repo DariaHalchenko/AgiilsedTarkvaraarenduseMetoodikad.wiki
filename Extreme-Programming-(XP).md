@@ -122,6 +122,7 @@ Best for | Startups and fast-changing environments | Projects with clear phases 
 
 ***
 
-![pilt](https://github.com/user-attachments/assets/abd4e840-ba99-477f-98f6-db02399373e7)
+![pilt](https://github.com/user-attachments/assets/8599c072-e2d5-4d14-81cd-02f1ea3c6e95)
+
 
 ***
