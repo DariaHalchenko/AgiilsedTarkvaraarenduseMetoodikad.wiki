@@ -113,4 +113,6 @@ Changing Priorities | Possible at any time | Only between sprints | Possible at 
 Team Size | Small teams (5–12 people) | Small teams (5–9 people) | Suitable for teams of any size
 Best for | Startups and fast-changing environments | Projects with clear phases and deliverables | Support, maintenance, operational workflows
 
+***
+
 ![](https://www.pmi.org/-/media/pmi/microsites/disciplined-agile/scrum-kanban-xp.png?rev=b1427aa5c8154c9bb15e2203889e45f2&sc_lang=en)
