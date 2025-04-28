@@ -16,9 +16,7 @@ XP helps you adapt to change, respond quickly to customer needs and deliver a hi
 
 ### Five values of extreme programming
 
-Five values of Extreme Programming:
-
-**1. Simplicity** - XP focuses on developing what is really needed, avoiding unnecessary complexity.
+1. Simplicity - XP focuses on developing what is really needed, avoiding unnecessary complexity.
 2. Communication - open and honest communication within the team is seen as critical to the success of the project.
 3. Feedback - XP includes frequent and rapid feedback from customers, allowing the project to adapt quickly to market demands.
 4. Courage - the team needs courage to make decisions, design changes and maintain high quality standards.
@@ -27,8 +25,6 @@ Five values of Extreme Programming:
 ![](https://miro.medium.com/v2/resize:fit:862/1*e5SJFuJPiXLz9P-pKQfJ-w.png)
 
 ### Five rules of extreme programming
-
-Five rules of extreme programming:
 
 1. Planning - XP requires constant viability checks and adjustments to the work plan.
 2. Management - In XP, it is important to maintain a balance in the work process by ensuring adequate information and task sharing.
@@ -46,8 +42,6 @@ Five rules of extreme programming:
 
 
 ### 12 Practices of Extreme Programming (XP)
-
-12 Practices of Extreme Programming (XP):
 
 **1. Collaborative planning.** All project participants - clients, architects, developers - plan the work together to have a common understanding of the goals.
 
