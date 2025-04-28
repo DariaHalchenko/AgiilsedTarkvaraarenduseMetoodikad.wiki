@@ -18,11 +18,11 @@ XP helps you adapt to change, respond quickly to customer needs and deliver a hi
 
 Five values of Extreme Programming:
 
-** 1. Simplicity** - XP focuses on developing what is really needed, avoiding unnecessary complexity.
-** 2. Communication** - open and honest communication within the team is seen as critical to the success of the project.
-** 3. Feedback** - XP includes frequent and rapid feedback from customers, allowing the project to adapt quickly to market demands.
-** 4. Courage** - the team needs courage to make decisions, design changes and maintain high quality standards.
-** 5. Respect** - each team member is valued for his or her contribution, and everyone must respect the opinions and work of colleagues.
+**1. Simplicity** - XP focuses on developing what is really needed, avoiding unnecessary complexity.
+**2. Communication** - open and honest communication within the team is seen as critical to the success of the project.
+**3. Feedback** - XP includes frequent and rapid feedback from customers, allowing the project to adapt quickly to market demands.
+**4. Courage** - the team needs courage to make decisions, design changes and maintain high quality standards.
+**5. Respect** - each team member is valued for his or her contribution, and everyone must respect the opinions and work of colleagues.
 
 ![](https://miro.medium.com/v2/resize:fit:862/1*e5SJFuJPiXLz9P-pKQfJ-w.png)
 
@@ -30,11 +30,11 @@ Five values of Extreme Programming:
 
 Five rules of extreme programming:
 
- **1. Planning** - XP requires constant viability checks and adjustments to the work plan.
- **2. Management** - In XP, it is important to maintain a balance in the work process by ensuring adequate information and task sharing.
- **3. Designing** - starting with as simple a project as possible, which can then be made more complex.
- **4. Coding** - coding should be done with the client and involves pair programming to improve the quality of the code.
- **5. testing** - all code should be unit tested before being included in the project, additional tests should be created if errors are found.
+**1. Planning** - XP requires constant viability checks and adjustments to the work plan.
+**2. Management** - In XP, it is important to maintain a balance in the work process by ensuring adequate information and task sharing.
+**3. Designing** - starting with as simple a project as possible, which can then be made more complex.
+**4. Coding** - coding should be done with the client and involves pair programming to improve the quality of the code.
+**5. testing** - all code should be unit tested before being included in the project, additional tests should be created if errors are found.
 
 ![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgB8yvxW79ipjILdHRVgKW4x6PcOghZhyphenhyphennb0OvvCr14uT4t2QWz8Bnov0ulsdWNwUPcjOunLdkttSGwZEaPsFPdIdmObson1NkNA_DxIAWpgeYF1_HRHz0u0cbowZ64ykAtc0ev7yc3vmjO/s1600/12.PNG)
 
