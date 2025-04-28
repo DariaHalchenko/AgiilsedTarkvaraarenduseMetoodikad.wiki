@@ -115,5 +115,4 @@ Best for | Startups and fast-changing environments | Projects with clear phases 
 
 ***
 
-тапмтоапртап
 ![](https://www.pmi.org/-/media/pmi/microsites/disciplined-agile/scrum-kanban-xp.png?rev=b1427aa5c8154c9bb15e2203889e45f2&sc_lang=en)
