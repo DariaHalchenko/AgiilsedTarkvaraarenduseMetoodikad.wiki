@@ -18,7 +18,7 @@ XP helps you adapt to change, respond quickly to customer needs and deliver a hi
 
 Five values of Extreme Programming:
 
-1. Simplicity - XP focuses on developing what is really needed, avoiding unnecessary complexity.
+**1. Simplicity** - XP focuses on developing what is really needed, avoiding unnecessary complexity.
 2. Communication - open and honest communication within the team is seen as critical to the success of the project.
 3. Feedback - XP includes frequent and rapid feedback from customers, allowing the project to adapt quickly to market demands.
 4. Courage - the team needs courage to make decisions, design changes and maintain high quality standards.
