@@ -100,7 +100,7 @@ User story mapping can be beneficial for product managers who want to move fast 
 
 * **Design Thinking / UX:** Story Map can be used in the empathy and prototyping phase.
 
-📚 When Story Map is especially useful
+## 📚 When Story Map is especially useful
 
 * Launching a new product or major feature.
 
@@ -116,4 +116,4 @@ User Story Mapping is more than just a planning technique — it’s a powerful 
 
 As with any Agile tool, its success depends on how it's used: involve real users, keep your goals clear, and treat the story map as a living artifact. When done right, Story Mapping becomes a bridge between ideas and impact — turning sticky notes into user success.
 
-![](https://images.ctfassets.net/4zfc07om50my/2L6PZsVa9BxA7Wx05nMwZU/7a58194fab6c423da972936de7ab0034/jobs-to-be-done-large?w=750&h=416&q=90&fm=png&bg=transparent)
+![{93BE8009-C5C1-4D4A-9073-BEC78B9FA90C}](https://github.com/user-attachments/assets/54bb5ce1-f562-4088-b5d5-e8fa4f00365e)
