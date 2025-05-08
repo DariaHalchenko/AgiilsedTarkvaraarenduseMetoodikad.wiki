@@ -88,18 +88,13 @@ Here’s a table outlining the benefits and drawbacks of Feature-Driven Developm
 
 * **Government and large corporations:** In large and often bureaucratic organizations, FDD helps structure processes, simplifying project control and improving communication between different teams and levels.
 
-|+ Comparison of FDD with Other Development Methodologies
-|-
-! Methodology !! Focus !! Key Characteristics !! Pros !! Cons
-|-
-| Agile || Flexibility and Rapid Delivery || Agile focuses on flexibility and responding to change. It emphasizes collaboration, iterative development, and customer feedback. || - High adaptability <br> - Frequent deliveries <br> - Continuous feedback || - Can lack structure <br> - Difficult to manage large-scale projects
-|-
-| FDD || Feature-Oriented Development || FDD focuses on delivering client-valued features incrementally. It is structured with clear roles and responsibilities, and it works with short, well-defined tasks. || - Structured and organized <br> - Clear roles and responsibilities <br> - Strong client focus <br> - Suitable for large-scale projects || - Can be overly rigid for smaller projects <br> - High dependency on experienced team members
-|-
-| Scrum || Iterative Development with Sprints || Scrum divides development into short iterations or sprints, where teams work on a set of tasks. The work is reviewed after each sprint for continuous improvement. || - Flexible <br> - Regular feedback from stakeholders <br> - Focus on teamwork || - Can be difficult to manage in larger projects <br> - Requires dedicated Scrum Master <br> - Short sprints can result in incomplete features
-|-
-| Waterfall || Sequential Development || Waterfall follows a linear and sequential approach where each phase is completed before moving to the next. It is a traditional approach often used for well-defined projects. || - Clear structure <br> - Easier to manage in smaller, less complex projects || - Inflexible to changes <br> - Long delivery cycles <br> - Can lead to late-stage errors
-|
+## Comparison of FDD with other development methodologies
+
+| Methodology | Description | Comparison with FDD |
+|-------------|-------------|----------------------|
+| **Agile** | A flexible, iterative approach focused on customer collaboration and rapid delivery. | Both Agile and FDD promote adaptability and frequent delivery. However, FDD is more structured, emphasizing modeling and planning around individual features. |
+| **Scrum** | An Agile framework using short, time-boxed iterations (sprints) and daily team collaboration. | While Scrum focuses on delivering work in sprints, FDD centers on building specific, well-defined features. FDD offers more formal processes, which can benefit larger teams. |
+| **Waterfall** | A linear, sequential development process with distinct phases (e.g., requirements, design, implementation). | Unlike Waterfall, FDD is iterative and allows for quicker adaptation to change through regular feature releases. |
 
 
 
