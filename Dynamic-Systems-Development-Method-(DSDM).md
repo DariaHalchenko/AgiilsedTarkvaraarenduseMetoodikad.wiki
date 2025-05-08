@@ -53,5 +53,57 @@ DSDM advocates the use of several proven practices, including:
 
 * **Full lifecycle coverage** – Supports everything from project initiation to post-delivery support.
 
+## 🧑‍🤝‍🧑 Key Roles in DSDM
 
+Role | Description
+-- | --
+Business Sponsor | Senior business representative who secures funding and supports the project.
+Business Visionary | Defines the project's business goals and long-term vision.
+Technical Coordinator | Oversees technical architecture, standards, and integration.
+Project Manager | Manages the overall project: planning, resources, and reporting.
+Team Leader | Organizes the development team's work and coordinates with other roles.
+Business Analyst | Bridges the gap between business and development; refines requirements.
+Solution Developer | Develops functionality based on user stories.
+Solution Tester | Ensures quality, requirement compliance, and system stability.
+
+## ✅ Benefits of Using DSDM
+
+    Focus on business value – Keeps the team aligned with delivering what matters most.
+
+    Fixed timeframes – Projects are managed through fixed-length timeboxes and iterations.
+
+    Flexibility with control – Maintains Agile adaptability while ensuring structured governance.
+
+    Ideal for critical projects – Especially in sectors like government, finance, or regulated industries where control and timelines are key.
+
+## 🧪 When to Use DSDM
+
+    The project has strict time and budget constraints but requires flexibility.
+
+    Multiple stakeholders are involved and need to collaborate efficiently.
+
+    The full lifecycle needs to be covered—from business analysis to deployment.
+
+    Alignment with corporate project management standards is important.
+
+## 📘 Fun Fact
+
+DSDM is the foundation of AgilePM – a popular certification course for managing Agile projects. AgilePM is based on the same principles but tailored more for project managers rather than developers only.
+
+## Comparison of DSDM with other Agile methodologies
+
+Criterion | DSDM | Scrum | Kanban
+-- | -- | -- | --
+Focus | Business value, deadlines, full project lifecycle | Incremental development, sprints | Task flow, work visualization
+Roles | Clearly defined (8+ roles) | 3 roles (Scrum Master, Product Owner, Team) | No fixed roles
+Planning | Timeboxing, MoSCoW prioritization | Sprint planning | Flow-based, flexible
+Projects | Suitable for large and business-critical projects | Suitable for flexible product development | Suitable for maintenance and continuous delivery
+Quality Management | Built-in, mandatory, no compromises | Through Definition of Done | Through WIP control and continuous review
+Flexibility | High, but within strict principles | Very high | Maximum, but with little structure
+
+## Conclusion
+
+DSDM is a proven methodology for managing complex, fast-paced projects with evolving requirements. By focusing on collaboration, flexibility, and iterative development, DSDM helps ensure that projects deliver the right solutions on time, within budget, and aligned with business needs. Whether you are working in software development, product design, or any other domain, DSDM’s structured approach can help you navigate the complexities of modern project management.
+
+![](https://i0.wp.com/newline.tech/wp-content/uploads/2018/03/Illustration_for_nlt_blog_dsdm-compressor.webp?resize=767%2C407&quality=80&ssl=1)
 
