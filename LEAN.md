@@ -36,11 +36,11 @@ The Lean concept is successfully applied to any business or production process, 
 
 While Lean management has many benefits, it is important to also consider the potential disadvantages, which can include:
 
-    * **Resistance to change:** Implementing a lean management system can be a significant change for an organization and may be met with resistance from employees who are used to more traditional ways of working.
+* **Resistance to change:** Implementing a lean management system can be a significant change for an organization and may be met with resistance from employees who are used to more traditional ways of working.
 
-    * **Difficulties in implementation:** Implementing a lean management system can be complex and challenging, requiring significant investment in training, infrastructure, and culture change.
+* **Difficulties in implementation:** Implementing a lean management system can be complex and challenging, requiring significant investment in training, infrastructure, and culture change.
 
-    * **Risk of over-focusing on data:** Lean management relies heavily on data and metrics to measure performance, which can lead to a focus on short-term results at the expense of long-term goals or strategic planning. 
+* **Risk of over-focusing on data:** Lean management relies heavily on data and metrics to measure performance, which can lead to a focus on short-term results at the expense of long-term goals or strategic planning. 
 
 ## Lean Management Examples 
 
@@ -56,15 +56,15 @@ While Lean management has many benefits, it is important to also consider the po
 
 Some of the most common lean tools and techniques used by organizations and teams new to the Lean philosophy include:
 
-    * **Value-Stream Mapping (VSM):** for visualization, analysis, and improvement of all the steps in a product or service delivery process.
-    * **5 Whys Root Cause Analysis:** for uncovering the root cause of process bottlenecks and constraints.
-    * **Kanban:** for defining, managing, and improving services that deliver knowledge work.
-    * **5S Method:** for workspace optimization to reduce waste and streamline processes.
-    * **Gemba Walk:** the main idea of the Gemba walk is for managers and leaders on every level to take regular walks around the shop floor and be involved in finding wasteful activities.
-    * **Andon:** a system developed to alert operators about an issue on the production line in lean manufacturing.
-    * **Continuous Flow:** allows you to move a single product through every step of your process instead of grouping work items into batches.
-    * **Heijunka:** reduce unevenness and minimize the risk of overburdening in processes.
-    * **Hoshin Kanri:** a 7-step planning process used to communicate strategic goals across the company.
+* **Value-Stream Mapping (VSM):** for visualization, analysis, and improvement of all the steps in a product or service delivery process.
+* **5 Whys Root Cause Analysis:** for uncovering the root cause of process bottlenecks and constraints.
+* **Kanban:** for defining, managing, and improving services that deliver knowledge work.
+* **5S Method:** for workspace optimization to reduce waste and streamline processes.
+* **Gemba Walk:** the main idea of the Gemba walk is for managers and leaders on every level to take regular walks around the shop floor and be involved in finding wasteful activities.
+* **Andon:** a system developed to alert operators about an issue on the production line in lean manufacturing.
+* **Continuous Flow:** allows you to move a single product through every step of your process instead of grouping work items into batches.
+* **Heijunka:** reduce unevenness and minimize the risk of overburdening in processes.
+* **Hoshin Kanri:** a 7-step planning process used to communicate strategic goals across the company.
 
 ## Linemanagement: Looking to the Future
 
