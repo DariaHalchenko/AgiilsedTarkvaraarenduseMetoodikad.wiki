@@ -100,3 +100,4 @@ The 5S tools of lean manufacturing include:
 * Shine
 * Standardize
 * Sustain
+![](https://www.highgear.com/wp-content/uploads/2023/06/lean-manufacturing-tools-1.jpg)
