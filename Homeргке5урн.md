@@ -1,1 +1,2 @@
 Welcome to the AgiilsedTarkvaraarenduseMetoodikad wiki!
+рекрук5енр54нр5ек
