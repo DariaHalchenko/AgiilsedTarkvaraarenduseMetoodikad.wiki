@@ -27,3 +27,25 @@ The result is a Story Map: all the user stories arranged in functional groups. T
 | ⚠️ Pitfall   | No Goal or Problem to Solve           | Without a guiding objective, priorities are unclear and work may be misdirected. |
 | ⚠️ Pitfall   | Map Not Visible                       | If the map isn’t constantly seen, teams may lose alignment and focus.            |
 
+## Visual tools for story mapping
+
+Tool | Features
+-- | --
+Lucidchart | A powerful diagramming and visual modeling tool that supports Story Mapping. Great for combining user stories with architecture and business process visualization.
+StoriesOnBoard | A dedicated Story Mapping tool. Integrates with Jira, Trello, and Azure DevOps. Easy to use, with a focus on MVP planning and prioritization.
+ClickUp | An all-in-one project management platform with boards and mind maps for Story Mapping. Suitable for complex and multi-team projects.
+Airfocus | Ideal for strategic product planning. Includes Story Mapping as part of its roadmap features. Great for feature prioritization.
+FigJam (by Figma) | A collaborative whiteboard tool built by Figma. Excellent for designers and product teams, supports custom Story Mapping layouts.
+Whimsical | A fast, minimalist visual planning tool, great for quick and simple Story Mapping during early discovery stages.
+Notion | Not a dedicated tool, but can be adapted for Story Mapping using board views and linked databases. Convenient for teams already using Notion as a workspace.
+
+## How to Create a Story Map in 6 Steps (With Examples)
+
+| Step | Title                           | Description                                                                                                                       | Example (Fun Events Club)                        |
+| -------- | ----------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------- |
+| 1️⃣      | Start With the Big Boulders     | Identify major user activities (big stories) your app supports. Arrange them in a user-logical sequence.                              | *Look for events, Join/host events, Moderate events* |
+| 2️⃣      | Crack Your Boulders Open        | Break activities into user tasks and subtasks. This forms the backbone of your Story Map.                                         | *“Join event” → Select event → View details → Join*  |
+| 3️⃣      | Find the Pebbles That Got Away  | Walk through the map with a stakeholder to identify missing steps, pain points, edge cases. Add sticky notes with insights.           | *Missed steps: “Edit event”, “Cancel RSVP”*          |
+| 4️⃣      | Put Your Pebbles in Line        | Prioritize tasks/subtasks within each activity (not across them). Focus on importance, not full detail.                               | *Order subtasks under “Host event” by necessity*     |
+| 5️⃣      | Sculpt a Valuable First Boulder | Choose the minimum set of tasks from each activity to form an MVP — something that works end-to-end.                              | *Basic flow: Search → View → Join event*             |
+| 6️⃣      | Continue Sculpting              | Plan next releases. Prioritize remaining stories across or within activities. Organize map horizontally to represent future releases. | *Next: Add chat, user profiles, filters, etc.*       |
