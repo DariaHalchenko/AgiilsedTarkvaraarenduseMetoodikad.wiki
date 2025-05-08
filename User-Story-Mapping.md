@@ -9,7 +9,7 @@ The result is a Story Map: all the user stories arranged in functional groups. T
 ## Story Mapping – Benefits & Pitfalls
 
 | Type   | Item                              | Description                                                                  |
-| ---------- | ------------------------------------- | -------------------------------------------------------------------------------- |
+| ----------    | ------------------------------------- | -------------------------------------------------------------------------------- |
 | ✅ Benefit   | Shared Understanding                  | Everyone can understand the whole application and contribute.                    |
 | ✅ Benefit   | Big Picture Visibility                | Keeps the entire system's structure and goals in view.                           |
 | ✅ Benefit   | Encourages Agile Development          | Supports iterative and incremental progress.                                     |
