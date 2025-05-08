@@ -1,0 +1,107 @@
+## History of Feature-Driven Development (FDD)
+
+Feature-Driven Development (FDD) was introduced in 1997 by Jeff De Luca and his team at United Overseas Bank (UOB) in Singapore. It was developed as a response to the challenges they faced in large-scale software development projects that required a structured and systematic approach to deliver results on time and within budget.
+
+The method was first applied to a real-world application for a large project involving 50 people with a strict 15-month timeline. The success of this project helped to refine the methodology and eventually, FDD was formally introduced to the software development community.
+
+In 1999, FDD was discussed in the book *Java Modeling in Color with UML*, which further popularized the methodology within the software development world. Since then, FDD has grown to be widely used in large-scale projects due to its structured approach to managing feature development and delivering results incrementally.
+
+![](https://media.geeksforgeeks.org/wp-content/cdn-uploads/20200427162820/FDD.png)
+
+## FDD Lifecycle
+
+FDD is characterized by its strong emphasis on developing features, where each feature is typically a small, client-valued function that can be completed in 2 weeks or less. The FDD lifecycle is divided into a series of well-defined steps:
+
+1. **Build Overall Model:** This is the initial step where the team builds a high-level model of the system. This model serves as a foundation for the features to be developed later. It includes understanding the domain and the system architecture.
+
+2. **Build Feature List:** After the overall model is completed, the team breaks down the system into a list of features. These features are typically small, client-valued pieces of functionality that can be developed in 2 weeks or less. This list acts as the blueprint for the system’s development.
+
+3. **Plan by Feature:** Once the feature list is ready, the development team organizes the features and plans the work. Each feature is assigned to a developer, and the schedule is set according to the team's capacity. The planning phase ensures that work is done incrementally, with clear goals for each feature.
+
+4. **Design by Feature:** In this phase, the design team focuses on designing each feature in detail. The design work is done incrementally, with the design for each feature being finalized before development begins. This phase ensures that the features are well thought out and ready for development.
+
+5. **Build by Feature:** Finally, the actual development work begins. Each feature is developed independently, and once completed, it is integrated into the overall system. The development process follows a rigorous process to ensure that each feature meets the specified requirements and functions as intended.
+
+6. **Generic Modeling Creation:** In this initial phase, the team creates a high-level model of the system that serves as the basis for future feature development. It includes domain and system architecture studies.
+
+7. **Creating a list of functionalities:** Once the overall model is complete, the team breaks the system down into a list of functionalities, each representing a small feature that can be implemented in two weeks or less. This list serves as the system development plan.
+
+8. **Planning by feature:** Once the list of features is ready, the team organizes the work for each feature. Each capability is assigned to a different developer, and a schedule is established to match the team's capabilities.
+
+9. **Design by Functional Capability:** In this phase, the team designs each functional capability in detail. The design is done in phases and each capability is designed separately before development begins.
+
+10. **Development by Functional Capability:** This is the actual development phase where each capability is designed and integrated into the system. Development follows a rigorous process to ensure that each feature meets the requirements and works properly.
+
+![](https://media.geeksforgeeks.org/wp-content/uploads/20241120124021737431/FDD.jpg)
+
+## Key Principles of FDD
+
+FDD is structured around a few key principles that help it stand out from other development methodologies:
+
+1. **Feature-Oriented:** Development is focused on delivering features rather than tasks or activities. Features are small and manageable, which makes it easier to track progress and maintain client focus.
+
+2. **Iterative and Incremental:** Features are developed iteratively and incrementally. Each feature is worked on for a fixed time period (usually 2 weeks), with the team moving to the next feature once the current one is completed.
+
+3. **Client-Centric:** Features are designed based on client needs. The development process ensures that every feature directly adds value to the client, leading to a high level of customer satisfaction.
+
+4. **Regular Builds and Reviews:** Regular builds ensure that features are integrated into the system as they are completed. This helps to detect and resolve issues early, keeping the project on track.
+
+5. **Clear Roles and Responsibilities:** FDD defines specific roles within the team, including a feature owner, who is responsible for each feature. This clarity in roles improves accountability and team coordination.
+
+## Characteristics of FDD
+
+* **Short iterative:** FDD lifecycle works in simple and short iterations to efficiently finish the work on time and gives good pace for large projects.
+* **Customer focused:** This agile practice is totally based on inspection of each feature by client and then pushed to main build code.
+* **Structured and feature focused:** Initial activities in lifecycle builds the domain model and features list in the beginning of timeline and more than 70% of efforts are given to last 2 activities.
+* **Frequent releases:** Feature-driven development provides continuous releases of features in the software and retaining continuous success of the project.
+
+## Advantages of FDD
+
+* Reporting at all levels leads to easier progress tracking.
+* FDD provides continuous success for larger size of teams and projects.
+* Reduction in risks is observed as whole model and design is build in smaller segments.
+* FDD provides greater accuracy in cost estimation of the project due to feature segmentation.
+
+## Disadvantages of FDD
+
+* This agile practice is not good for smaller projects.
+* There is high dependency on lead programmers, designers and mentors.
+* There is lack of documentation which can create an issue afterwards.
+
+## The benefits and drawbacks of Feature-Driven Development (FDD):
+Here’s a table outlining the benefits and drawbacks of Feature-Driven Development (FDD):
+
+| Benefits                                                                                                                                                     | Drawbacks                                                                                                                                             |
+| ---------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Increased Efficiency: FDD breaks down development into smaller, manageable tasks, allowing teams to deliver software features more efficiently.              | Requires Significant Planning: FDD needs careful upfront planning to create the feature list and model, which can take time.                          |
+| Improved Team Coordination: FDD ensures that all team members are aligned and on the same page, enhancing collaboration.                                     | May Not Be Suitable for Small Projects: FDD is designed for large-scale projects, so it might be overkill for small teams or simple projects.         |
+| Customer Satisfaction: The methodology focuses on delivering features that are valuable to the customer, ensuring their satisfaction.                        | Feature-Centric: Focusing primarily on features may sometimes overlook broader system concerns, such as technical debt or scalability.                |
+| Quality: FDD places a strong emphasis on maintaining high-quality standards throughout the development process, helping deliver reliable, bug-free software. | Rigid Structure: The process can sometimes feel rigid, especially if the project requires flexibility or changes to the feature list mid-development. |
+
+## Application of FDD in various industries
+
+* **Software Development:** FDD is used to manage the development of software products where it is important to clearly define functionality and iterate quickly to achieve results.
+
+* **Financial Technology:** For large-scale fintech projects where a high degree of accuracy and compliance with customer requirements is important, FDD helps to systematize and accelerate development processes, allowing faster adaptation of the product to market needs.
+
+* **Mobile applications:** For mobile applications where new features need to be added quickly with regular updates, FDD provides a convenient model for working on small but valuable features that can be released regularly.
+
+* **Government and large corporations:** In large and often bureaucratic organizations, FDD helps structure processes, simplifying project control and improving communication between different teams and levels.
+
+|+ Comparison of FDD with Other Development Methodologies
+|-
+! Methodology !! Focus !! Key Characteristics !! Pros !! Cons
+|-
+| Agile || Flexibility and Rapid Delivery || Agile focuses on flexibility and responding to change. It emphasizes collaboration, iterative development, and customer feedback. || - High adaptability <br> - Frequent deliveries <br> - Continuous feedback || - Can lack structure <br> - Difficult to manage large-scale projects
+|-
+| FDD || Feature-Oriented Development || FDD focuses on delivering client-valued features incrementally. It is structured with clear roles and responsibilities, and it works with short, well-defined tasks. || - Structured and organized <br> - Clear roles and responsibilities <br> - Strong client focus <br> - Suitable for large-scale projects || - Can be overly rigid for smaller projects <br> - High dependency on experienced team members
+|-
+| Scrum || Iterative Development with Sprints || Scrum divides development into short iterations or sprints, where teams work on a set of tasks. The work is reviewed after each sprint for continuous improvement. || - Flexible <br> - Regular feedback from stakeholders <br> - Focus on teamwork || - Can be difficult to manage in larger projects <br> - Requires dedicated Scrum Master <br> - Short sprints can result in incomplete features
+|-
+| Waterfall || Sequential Development || Waterfall follows a linear and sequential approach where each phase is completed before moving to the next. It is a traditional approach often used for well-defined projects. || - Clear structure <br> - Easier to manage in smaller, less complex projects || - Inflexible to changes <br> - Long delivery cycles <br> - Can lead to late-stage errors
+|
+
+
+
+
+
