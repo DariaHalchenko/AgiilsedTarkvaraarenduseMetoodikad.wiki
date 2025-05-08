@@ -69,3 +69,34 @@ Some of the most common lean tools and techniques used by organizations and team
 ## Linemanagement: Looking to the Future
 
 As technology continues to evolve, lin-management continues to adapt. The integration of digital tools and data analytics is significantly changing lin practices. For example, lin-manufacturing now makes heavy use of Industry 4.0 technologies such as IoT sensors and artificial intelligence to make real-time decisions and further optimize processes. In addition, lin-management is increasingly being applied to achieve sustainability, including reducing environmental losses and carbon emissions.
+
+## Optimizing Manufacturing with Lean Tools: A Guide
+
+### What are the tools for lean manufacturing?
+
+There are many lean manufacturing tools that you can use within your organization. The most common tools include:
+* 5S
+* Kanban
+* Kaizen
+* Value stream mapping (VSM)
+
+### What are the 7S of lean tools?
+
+The 7S model extends the 5S framework but includes two extra elements that further emphasize continuous improvement and employee involvement. These additional elements are:
+
+* Safety: This focuses on creating a safe work environment by identifying and addressing potential hazards in the workplace.
+* Skills: You’ll want to develop and maintain your employees’ necessary skills. This includes encouraging ongoing training and improvement to maintain a skilled workforce.
+
+### Why are lean tools important?
+
+Lean manufacturing tools are incredibly important. They help to eliminate waste, ensure efficient processes, reduce costs, improve quality, and increase customer satisfaction. Ultimately, this fosters a manufacturing culture of continuous improvement.
+
+### What are the 5S tools of lean manufacturing?
+
+The 5S tools of lean manufacturing include:
+
+* Sort
+* Set in order
+* Shine
+* Standardize
+* Sustain
